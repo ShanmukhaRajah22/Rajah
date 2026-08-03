@@ -1,23 +1,11 @@
 <h1 align="center">Hi 👋, I'm Shanmukha Rajah</h1>
 
 <h3 align="center">
-Backend Developer • TypeScript • Node.js • AWS
+100X Dev with Backend Knowledge from its First Principle's
 </h3>
 
 ---
 
-### Connect with me
-
-<p align="left">
-  <a href="https://github.com/shanmukharajah22" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" width="40" height="40"/>
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linkedin.svg" alt="LinkedIn" width="40" height="40"/>
-  </a>
-</p>
-
----
 
 ### Languages and Tools
 
@@ -169,12 +157,3 @@ Backend Developer • TypeScript • Node.js • AWS
 
 </p>
 
----
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shanmukharajah22&show_icons=true&theme=github_dark" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=shanmukharajah22&show_icons=true&layout=compact&theme=github_dark" />
-</p>
