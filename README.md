@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Shanmukha Rajah</h1>
 
-<h3 align="center">
-100X Dev with Backend Knowledge from its First Principle's
-</h3>
 
----
 
 
 ### Languages and Tools
